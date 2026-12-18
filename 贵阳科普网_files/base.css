@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+body,ol,ul,h1,h2,h3,h4,h5,h6,p,th,td,dl,dd,form,fieldset,legend,input,textarea,select{margin:0;padding:0}
+.w1000{width:1000px; margin:0 auto;}
+.w750{width:750px;}
+.w239{width:239px;}
+.h11{height:11px;}
+body{font:12px "宋体","Arial Narrow",HELVETICA;background:#fff;-webkit-text-size-adjust:100%}
+table{border-collapse:collapse;border-spacing:0}
+ol, ul{ list-style:none;}
+img{ border:none; text-decoration:none; vertical-align:middle;}
+h1,h2,h3,h4,h5,h6{ font-weight:normal; font-size:12px;}
+a{text-decoration:none; color:#000;}
+a img, :link img, :visited img{ border:0;}
+.clear {clear:both;}
+.clearfix:after { content: "."; display: block; height: 0; clear: both; visibility: hidden;}
+* html .clearfix {height: 1%;}
+*+html .clearfix {min-height: 1%;}
+* html{ background-image:url(about:blank); background-attachment:fixed;}
+.fs14{font-size:14px;}
+.fs16{font-size:16px;}
+.fs12{font-size:12px;}
+.dot{width:3px; height:3px; display:inline-block;  background:url(sprite.png) center; background-position:-611px -36px; margin:auto 4px; vertical-align:middle;}
+#columnmain #mainleft{float:left; border:1px solid #e6e6e6; min-height:600px;}
+#columnmain #mainright{float:right;min-height:600px;}
+form{display:inline-block;*display:inline;}
+
+

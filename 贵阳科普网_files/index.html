@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://www.gykp.cn/c7769/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>贵阳科普网</title>
+
+  <link href="./base(1).css" rel="stylesheet" type="text/css">
+  <link href="./global.css" rel="stylesheet" type="text/css">
+  <script type="text/javascript" src="./jquery.js"></script><script type="text/javascript" src="./ui.js" data-appurl="/gygov"></script><link type="text/css" rel="stylesheet" href="./info.css"><link type="text/css" rel="stylesheet" href="./channel.css"><script type="text/javascript" src="./visit.js"></script><script type="text/javascript" src="./layer.js"></script><link rel="stylesheet" href="./layer.css" id="layui_layer_skinlayercss" style=""><script type="text/javascript" src="./bs.js"></script>
+  <style>
+  .top{
+	height: 449px;
+	width: 100%;
+	background: url(/gygov/DFS//template/2108/images/top-bg.png) center no-repeat;
+}
+.nav .w {
+    width: 1360px; 
+}
+.top .w div{
+	width: 790px;
+	float: right;
+	margin-right: 115px;
+	margin-top: 267px;
+	font-size: 14px;
+	color: #fff;
+	line-height:20px;
+}
+.top .w div p{
+	text-indent: 2em;
+}
+.top .w div span{
+	margin-right: 200px;
+}
+.nav{
+	width: 100%;
+	height: 70px;
+	line-height: 70px;
+	background: url(/gygov/DFS//template/2108/images/nav-bg.png) center no-repeat;
+}
+
+.nav a{
+	float: left;
+	margin: 0 18px;
+	font-size: 17px;
+	color: #fff;
+	text-align: center;
+}
+  </style>
+</head>
+
+<body marginwidth="0" marginheight="0">
+<div class="top">
+			<div class="w">
+				<div class="clearfix autotype" id="autotype">
+					<p>中国科协各级组织要坚持为科技工作者服务、为创新驱动发展服务、为提高全民科学素质服务、为党和政府科学决策服务的职责定位，推动开放型、枢纽型、平台型科协组织建设，接长手臂，扎根基层，团结引领广大科学工作者积极进军科技创新，组织开展创新争先行动，促进科技繁荣发展，促进科学普及和推广，真正成为党领导下团结联系广大科技工作者的人民团体，成为科技创新的重要力量。</p>
+					_</div>
+			</div>
+		</div>
+     
+		<div class="nav">
+			<div class="w">
+				<a href="http://www.gykp.cn/" target="_parent">首页</a>
+				<a href="http://www.gykp.cn/c7770/index.html" target="_parent">重要新闻</a>
+				<a href="http://www.gykp.cn/c7772/index.html" target="_parent">科协概况</a>
+				<a href="http://www.gykp.cn/c7727/index.html" target="_parent">工作动态</a>
+				<a href="http://www.gykp.cn/c7771/index.html" target="_parent">通知公告</a>
+				<a href="http://www.gykp.cn/c7774/index.html" target="_parent">学会学术</a>
+				<a href="http://www.gykp.cn/c7778/index.html" target="_parent">科学普及</a>
+				<a href="http://www.gykp.cn/c7782/index.html" target="_parent">区（市县）科协</a>
+				<a href="http://www.gykp.cn/c7783/index.html" target="_parent">企事业科协</a>
+				<a href="http://www.gykp.cn/c7789/index.html" target="_parent">贵阳科技馆</a>
+				<a href="http://www.gykp.cn/c7792/index.html" target="_parent">每日科普</a>
+				<a href="http://www.gykp.cn/c19947/index.html" target="_parent">科技工作者之家</a>
+			</div>
+		</div>
+<script>
+  
+  $.fn.autotype = function() {
+    var $text = $(this);
+
+    console.log('$text:', $text);
+    var str = $text.html(); //返回被选 元素的内容
+    console.log('str:', str);
+    var index = 0;
+    var x = $text.html('');
+    console.log('x:', x);
+    //$text.html()和$(this).html('')有区别
+
+    var timer = setInterval(function() {
+        //substr(index, 1) 方法在字符串中抽取从index下标开始的一个的字符
+        var current = str.substr(index, 1);
+
+        if (current == '<') {
+            //indexOf() 方法返回">"在字符串中首次出现的位置。
+            index = str.indexOf('>', index) + 1;
+        } else {
+            index++;
+        }
+
+        //console.log(["0到index下标下的字符",str.substring(0, index)],["符号",index & 1 ? '_': '']);
+        //substring() 方法用于提取字符串中介于两个指定下标之间的字符
+        $text.html(str.substring(0, index) + (index & 1 ? '_' : ''));
+        index > $text.html().length + 10 && (index = 0);
+        /*if(index >= str.length){
+        	clearInterval(timer);
+
+        }*/
+    }, 100);
+};
+$("#autotype").autotype();
+  
+  </script>
+
+
+</body></html>

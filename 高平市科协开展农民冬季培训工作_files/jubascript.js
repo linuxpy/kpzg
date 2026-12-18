@@ -1,0 +1,1 @@
+var juba_uuid = "";(function(){ var juba = document.createElement("script");juba.type = "text/javascript";juba.async = true;juba.src = "/api-gateway/jpaas-juba-front-server/sync/detailcollect.do";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(juba,s);})();

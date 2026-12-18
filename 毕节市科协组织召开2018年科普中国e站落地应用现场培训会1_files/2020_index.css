@@ -1,0 +1,168 @@
+@charset "utf-8";
+/* CSS Document */
+@import url(2020_reset.css);
+@import url(2020_header.css);
+@import url(2020_footer.css);
+.Mid{width:1240px;margin: 0 auto 0px;}
+
+/*头条*/
+.ind_news_box{width:1200px;  margin:0 auto; height:110px; background:#fff;padding: 15px 20px; margin-top: 10px;position: relative;}
+.ind_tzgg{ height: 110px;background: #f5f5f5;}
+.ind_tzgg_tit{ width:1200px; height:48px;  border-bottom: 1px  dashed #bfbfbf; padding-top: 12px;}
+.ind_tzgg_tit span{ width: 121px; height: 39px; line-height: 39px; background: url(2020_ind_img01.png) no-repeat; float: left; text-align: center; font-size: 22px; color: #fff; font-weight: bold; margin-left: 40px;}
+.ind_tzgg_tit span a:hover{color: #fff; }
+.ind_tzgg_tit h1{ width:1019px; height:39px; float: left; margin-left: 20px; font-size:26px; font-weight: bold; color: #ff0008; text-align: center;  }
+.tt_Slide{width:1140px;height: 30px;padding: 0px 20px;margin-top:10px;overflow: hidden;}
+.tt_Slide ul{text-align:center;width:100%;}
+.tt_Slide ul li{width: auto;float: left;display:inline-block;}
+.tt_Slide ul li a{padding-left:12px;background: url(2020_ind_ico.png) left center no-repeat;color: #333;display: block;max-width: 348px;float: left;height: 30px;line-height: 30px;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;}
+.ind_tzgg ul li span{display: block;width: 40px;float: left;text-align: center;/* margin: 0px 15px 0px 0px; */line-height: 30px;}
+
+.ind_news_box2{width:1200px;  margin:0 auto; height:440px; background:#fff;padding: 10px 20px; margin-top: 10px;}
+.part1{width:1170px;  margin: 0 auto;}
+/*焦点图*/
+.news_Focus{ width:642px; height:436px; overflow:hidden; position:relative; }
+.news_Focus .pic img { width:642px; height:436px; display: block; }
+.news_Focus .txt-bg { position: absolute; bottom: 0px; z-index: 1; height:40px; width:642px; background: #000; filter: alpha(opacity=50); opacity: 0.5; overflow: hidden; }
+.news_Focus .txt { position:absolute;left:0px; bottom: 0px; z-index:2; height: 40px; width:500px; overflow: hidden; }
+.news_Focus .txt li{ width:98%; height:40px; line-height:40px; position:absolute; bottom:-40px;}
+.news_Focus .txt li a{ display: block; width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; padding: 0 0 0 10px; font-size: 16px; color: white; transition:all 0.3s;}
+.news_Focus .txt li a:hover{letter-spacing:1px;}
+.news_Focus .num { position: absolute; z-index:3; bottom:12px; right:10px; color: #fff; }
+.news_Focus .num li{ float:left; overflow:hidden; margin-right:2px;  cursor:pointer; display: block;width: 10px;height: 10px;background: #ffffff;cursor: pointer;border-radius: 50%;}
+.news_Focus .num li.on,.Focus .num li:hover{background: #c90101;}
+.news_Focus>a{ display:block; width:60px; height:150px; position:absolute; top:100px; cursor:pointer;}
+.news_Focus>a.prev{ left:0;}
+.news_Focus>a.next{ right:0; background-position:-80px 0;}
+.news_Focus>a:hover{ background-position-y:-170px;}
+
+/*要  闻  学会学术 地方科协*/
+.ind_yw{width:538px; height:436px; float: left; overflow:hidden;white-space:nowrap;text-overflow:ellipsis; margin-left: 20px; }	
+.ind_yw .hd{ line-height:42px; height:42px; background:#f5f5f5;}	
+.ind_yw .hd .more{ float:right; width: 50px;  height: 17px; font-size: 14px;  color: #909090; float: right; }	
+.ind_yw .hd .more a:hover{ color:#358ae5;}
+.ind_yw .hd ul{ z-index:5;  height:42px; overflow:hidden;}	
+.ind_yw .hd li{ width: 140px; height: 42px; float:left;  cursor:pointer; font-size: 18px; text-align: center; color: #000; }	
+.ind_yw .hd li.on{ height:42px; line-height:42px;  background:#358ae5;  color:#fff; }
+.ind_yw .hd li a:hover{ color: #fff; }
+.ind_yw .bd{ clear:both; margin-top: 12px; }		
+.ind_yw .bd ul a{ width: 430px; color:#333;  height:39px; line-height:39px; background-image:url(2020_ind_ico1.png);background-repeat:no-repeat; float: left; padding-left:18px; background-position:1px center; overflow:hidden;white-space:nowrap;text-overflow:ellipsis; }
+.ind_yw .bd ul span{ width:60px; color: #999999;height:39px; line-height:39px;}
+.ind_yw .bd ul a:hover{ color: #0081ce;}
+
+
+.ind_zjkx_box{width:1240px; margin:0 auto; height:140px; margin-top: 10px;}
+.ind_zjkx_boxl{ width:860px; height:120px;background:#fff;padding: 15px 20px; float: left;}
+.ind_zjkx_boxl h1{ width:104px; height: 120px; float: left;}
+.ind_zjkx_boxc{ width: 743px; float: right;}
+.ind_zjkx_boxc ul li{ width: 204px; height:88px; background-image: url(2020_ind_img03.png);background-repeat:no-repeat;   padding: 20px 20px; float: left; margin-left: 5px;}
+.ind_zjkx_boxc ul li .tit em{ width:5px; height: 21px; background-image: url(2020_ind_img04.png);background-repeat:no-repeat;  float: left; margin-right: 8px; margin-top:2px;}
+.ind_zjkx_boxc ul li .tit a{ font-size: 18px; font-weight: bold; color: #358ae5;}
+.ind_zjkx_boxc ul li .cont{margin-top: 8px;}
+.ind_zjkx_boxc ul li .cont span{width:52px; height:48px; background-image: url(2020_ind_img05.png);background-repeat:no-repeat;float: left;margin-top: 12px; }
+.ind_zjkx_boxc ul li .cont span.bnt1{background-position: 0px 0px; }
+.ind_zjkx_boxc ul li .cont span.bnt2{background-position: 0px -48px;}
+.ind_zjkx_boxc ul li .cont span.bnt3{background-position: 0px -96px; }
+.ind_zjkx_boxc ul li a:hover{color: #0081ce;}
+.ind_zjkx_boxc ul li .cont:hover span{transform: rotate(360deg);-moz-transform: rotate(360deg); -webkit-transform: rotate(360deg); transition: transform 0.7s ease-out 0s;-moz-transition:transform 0.7s ease-out 0s; -webkit-transition: transform 0.7s ease-out 0s;}
+
+.ind_zjkx_boxc ul li .cont div{ width: 149px;  float: right;}
+.ind_zjkx_boxc ul li .cont div a{margin-left:8px; *margin-left:4px;line-height:32px; color:#333;}
+.ind_zjkx_boxc ul li .cont div a:hover{ color:#358ae5;}
+
+.ind_zjkx_boxr{width:305px; height:114px;background:#fff;padding: 18px 12px; float: left; margin-left: 10px;}
+.ind_zjkx_boxr a{ float: left;}
+
+
+/* 政务公开 科技人才 组织建设*/
+.ind_zwgk{width:428px; height:216px; float: left; margin-top: 10px; background: #fff; padding: 12px 12px; }
+.ind_zwgk .hd{ width:100%; float:right; height:40px; margin-bottom: 12px; border-bottom:1px solid #ddd;  }
+.ind_zwgk .hd h1{ width:185px; float: left;height:40px; line-height:40px; font-size: 24px; font-weight: bold; color: #358ae5;}
+.ind_zwgk .hd h1 a{color:#358ae5;height:40px; line-height: 40px; background: url(2020_ind_img09.png) left bottom no-repeat;float: left}
+.ind_zwgk .hd li{ width:auto; height:40px; line-height: 40px; font-size:16px; float: left;  text-align: center;  }
+.ind_zwgk .hd li a{ width:auto;color:#333;  float: left; font-size:18px; font-weight: bold; margin: 0px 3px; }
+.ind_zwgk .hd li.on a,.zcjd_box2 .hd li:hover a{color:#358ae5; font-weight: bold; }
+.ind_zwgk .hd li span{float: left; margin-left: 8px; color:#666;}
+.ind_zwgk_list{width:425px;overflow: hidden; float: left}
+.ind_zwgk_list ul li{background-image:url(2020_ind_ico1.png);background-repeat:no-repeat;background-position:1px center;line-height:34px;*line-height:34px;*height:34px;position: relative;padding-left: 15px; }
+.ind_zwgk_list ul li a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:77%;line-height:34px;*line-height: 34px;*height: 34px; color: #474747;}
+.ind_zwgk_list ul li a:hover{color:#358ae5; }
+.ind_zwgk_list ul li span{ position: absolute; right: 0; top: 0;color:#666;}
+
+
+.ind_zwgk1{width:414px; height:216px; float: left; margin-top: 10px; background: #fff; padding: 12px 12px; margin-left: 10px; }
+.ind_zwgk1 .hd{ width:100%; float:right; height:40px; margin-bottom: 12px; border-bottom:1px solid #ddd;  }
+.ind_zwgk1 .hd h1{ width:170px; float: left;height:40px; line-height:40px; font-size: 24px; font-weight: bold; color: #358ae5;}
+.ind_zwgk1 .hd h1 a{color:#358ae5;height:40px; line-height: 40px; background: url(2020_ind_img09.png) left bottom no-repeat; float: left}
+.ind_zwgk1 .hd li{ width:auto; height:40px; line-height: 40px; font-size:16px; float: left;  text-align: center;  }
+.ind_zwgk1 .hd li a{ width:auto;color:#333;  float: left; font-size:18px; font-weight: bold; margin: 0px 3px; }
+.ind_zwgk1 .hd li.on a,.zcjd_box2 .hd li:hover a{color:#358ae5; font-weight: bold; }
+.ind_zwgk1 .hd li span{float: left; margin-left: 8px; color: #666;}
+.ind_zwgk1_listc{ width:225px; overflow: hidden; margin-left: 10px; float: left;}
+.ind_zwgk1_listc ul li{background-image:url(2020_ind_ico1.png);background-repeat:no-repeat;background-position:1px center;line-height:34px;height:34px;*line-height:34px;*height:34px;position: relative;padding-left: 15px; }
+.ind_zwgk1_listc ul li a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width: 100%;height:34px;line-height:34px;*line-height: 34px;*height: 34px; color: #474747;}
+.ind_zwgk1_listc ul li a:hover{color:#358ae5; }
+.ind_zwgk1_listc ul li span{ position: absolute; right: 0; top: 0;color:#666;}
+
+
+.ind_zwgk1_list .pic_ld{ width:140px; height:162px; overflow:hidden; position:relative; }
+.ind_zwgk1_list .pic_ld .pic img { width:140px; height:162px; display: block; }
+.ind_zwgk1_list .pic_ld .txt-bg {position: absolute;bottom: 0px;z-index: 1;height: 30px;width:169px;background: #000;filter: alpha(opacity=50);opacity: 0.5;overflow: hidden;}
+.ind_zwgk1_list .pic_ld .txt { position:absolute;left:0px; bottom: 0px; z-index:2; height: 30px; width:169px; overflow: hidden; }
+.ind_zwgk1_list .pic_ld .txt li{width:98%;height: 30px;line-height: 30px;position:absolute;left:0px;}
+.ind_zwgk1_list .pic_ld .txt li a{display: block;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding: 0 0 0 10px;font-size: 16px;color: white;transition:all 0.3s;}
+.ind_zwgk1_list .pic_ld .txt li a:hover{letter-spacing:1px;}
+.ind_zwgk1_list .pic_ld .num { position: absolute; z-index:3; bottom:12px; right:10px; color: #fff; }
+.ind_zwgk1_list .pic_ld .num li{ float:left; overflow:hidden; margin-right:2px;  cursor:pointer; display: block;cursor: pointer;border-radius: 50%;}
+.ind_zwgk1_list .pic_ld .num li.on,.Focus .num li:hover{ }
+.ind_zwgk1_list .pic_ld>a{ display:block; width:60px; height:150px; position:absolute; top:100px; cursor:pointer;}
+
+.ind_zwgk1_list .pic_ld>a:hover{ background-position-y:-170px;}
+
+
+.ind_zwgk2{width:305px; height:216px; float: left; margin-top: 10px; background: #fff; padding: 12px 12px; margin-left: 10px; }
+.ind_zwgk2 h1{ width:305px; float: left;height:40px; line-height:40px;  }
+.ind_zwgk2 h1 a{color:#358ae5;height:40px; line-height: 40px; font-size: 24px; background: url(2020_ind_img09.png) left bottom no-repeat; float: left;font-weight: bold;}
+.ind_zwgk2 h1 span a{ float: right; height:40px; line-height: 40px; font-size: 14px; color:#666 !important; background: none; font-weight: 400; }
+.ind_zwgk2 h1 span a:hover{color:#358ae5 !important;}
+.ind_zwgk2_listc{ width:305px;overflow: hidden; float: left; margin-top: 10px;}
+.ind_zwgk2_listc ul li{background-image:url(2020_ind_ico1.png);background-repeat:no-repeat;background-position:1px center;line-height:34px;height:34px;*line-height:34px;*height:34px;position: relative;padding-left: 15px; }
+.ind_zwgk2_listc ul li a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width: 60%;height:34px;line-height:34px;*line-height: 34px;*height: 34px; color: #474747;}
+.ind_zwgk2_listc ul li a:hover{color:#358ae5; }
+.ind_zwgk2_listc ul li span{ position: absolute; right: 0; top: 0;color:#666;}
+
+
+
+/*热点专题*/
+.ind_rdzt{ width:1210px; height:90px; float: left; margin: 10px 0px;  background: #fff; padding: 15px 15px;}
+.ind_rdzt h1{ width:58px; height:70px; float: left; background: #0081ce; padding: 12px 12px;}
+.ind_rdzt h1 a{ width:58px; text-align: center; line-height: 35px; font-size: 24px; font-weight: bold; color: #fff; }
+.ind_rdzt_01{/* width:1145px; */height:90px;position: relative;float: left;overflow: hidden;}
+.ind_rdzt_01 .pic{width: 1118px;float:right;}
+.ind_rdzt_01 .pic ul {}
+.ind_rdzt_01 .pic ul li{width:251px;height:90px;overflow:hidden;float: left;margin-left: 27px;position: relative;}
+.ind_rdzt_01 .pic ul li a{ width:251px;height:90px;float: left;}
+.ind_rdzt_01 .pic ul li a img{ width:251px;height:90px;}
+.ind_rdzt_01 .aniu{ width:50px; height: 90px; position:absolute; right: 0px; bottom: 0px; background: #0081ce;  z-index: 999px;}
+.ind_rdzt_01 .aniu .ZtzlBox_l{ width:23px; height:15px; float:left; background:url(2020_ind_jt11.png) no-repeat;position:absolute;cursor: pointer; top:18px; left:12px;}
+.ind_rdzt_01 .aniu .ZtzlBox_r{ width:23px; height:15px; float:right; background:url(2020_ind_jt2.png) no-repeat;position:absolute;cursor: pointer;  top:60px; right:13px;}
+.ind_rdzt_01 .aniu .ZtzlBox_l:hover{background:url(2020_ind_jt1.png) no-repeat;}
+.ind_rdzt_01 .aniu .ZtzlBox_r:hover{background:url(2020_ind_jt21.png) no-repeat;}
+
+/*科技学会 飘导航*/
+.ewm {padding: 10px 0px; width: 70px;height: 260px;position: fixed; left: 50% !important;margin-left: 630px !important;background: #ffffff;}
+.ewm ul li {width: 60px;margin:0 auto 13px;position: relative; height:63px;}
+.ewm ul li a em{display:block;margin:0 auto;}
+.ewm ul li a p{width: 60px;height:auto;font-size:12px;line-height:25px;text-align: center;margin-bottom: 12px;} 
+.ewm ul li i{display:block;width:40px;height:1px;background:#dddddd;margin:0 auto;}
+.ewm ul li.zjld_kx em{width: 30px;height: 25px;background: url(2020_wx1.png) no-repeat;}
+.ewm ul li.zjld_rx{height:77px;}
+.ewm ul li.zjld_rx p{line-height:20px;margin-top:7px;}
+.ewm ul li.zjld_yd em{width:17px;height: 34px;background: url(2020_ydd1.png) no-repeat;}
+.ewm ul li.zjld_rx em{ width:26px; height:30px;background: url(2020_rx1.png) no-repeat;}
+.ewm  ul .close{text-align: center;color:#0081ce;height: auto;margin-bottom: 0px;}
+.ewm ul li .lm_close{font-size:12px;}
+.ewm ul li span{width:176px;height: 176px;position: absolute;top:0px;right: 66px;display: none;}
+.ewm ul li span img{width:100%;height: 100%;}
+.ewm ul li:hover span {display: block;}
+.ewm ul li a:hover{color:#0081ce;} 

@@ -1,0 +1,62 @@
+@charset "utf-8";
+/* CSS Document */
+@import url(2020_reset.css);
+@import url(2020_header.css);
+@import url(2020_footer.css);
+
+.Main{ background-color:#FFF; width:1200px !important; padding: 20px 20px;}
+
+.Address{height:40px;padding-left:30px;line-height:40px;font-size:14px;background:url(pos_icon.png) left center no-repeat;border-bottom: 1px solid #d7e5f1;}
+.folder a{font-size:14px;display:block;line-height:15px;}
+.filetree li{padding-bottom:5px;}
+.filetree span.folder, .filetree span.file{padding-left:20px;}
+.LeftBox h1{display:block;width:100%;font-size: 20px;background:#358ae5;color:#FFFFFF;min-height:50px;text-align: center;height: 50px;line-height: 50px; font-weight:bold;}
+//.LeftBox .xxgkTree a{background:none;height:15px;line-height: 15px;font-size: 14px;color: #444;padding-left: 0px;}
+/*左侧*/
+.LeftBox{width: 280px;min-height: calc(100vh - 560px);}
+.LeftBox>h2{font-size: 18px;background: #358ae5;color: #FFFFFF;height: auto!important;min-height:50px;line-height: 50px;padding: 4px 0px!important;text-align: center; font-size: 20px;font-weight: bold;}
+.LeftBox>ul{width: 248px;border: 1px solid #e6e6e6;padding: 0px 15px;min-height: 762px;}
+.LeftBox>ul>li{font-size: 16px;color: #222;}
+.LeftBox>ul>li>a{display:block;line-height: 45px;background: url(2017_w_img05.png) 10px center no-repeat;background-color:#f2f2f2;margin:10px auto;font-size: 16px;padding-left:35px;width: 215px;height:45px;color: #333;display: block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.LeftBox>ul>li.on>a,.LeftBox>ul>li:hover>a{background: url(2017_w_img04.png) 10px center no-repeat;background-color:#f2f2f2;color: #358ae5;}
+.LeftBox ul li.line-20>a{ line-height:25px;}
+.LeftBox ul li.line-25{background: url(2017_w_img05.png) 10px 10px no-repeat;padding-left: 27px;}
+.LeftBox ul li.line-26{background: url(2017_w_img05.png) 10px 18px no-repeat;padding-left: 27px;}
+
+/**** 左导航_热点专题  ****/
+ul {list-style: none; margin: 0px;padding: 0px;}
+a{text-decoration:none;}
+.list_nav{width: 280px;min-height: calc(100vh - 560px);float: left;  overflow: hidden; }
+.list_nav h1{width:100%;font-size: 20px;background:#358ae5;color:#FFFFFF;min-height: 24px!important;text-align: center;height: 50px;line-height: 50px;}
+.list_nav h1 a{width:100%;height: 50px;line-height: 50px;color:#fff;letter-spacing:2px;font-weight: bold;}
+	
+.list_nav_tit{width: 248px;border: 1px solid #e6e6e6;padding: 0px 15px;min-height: 770px;}
+.list_nav_tit h3{wwidth: 205px;padding: 15px 15px 15px 15px;background: #f2f2f2;margin-top: 20px; font-size: 16px; color:#333;}
+.list_nav h3.on,.list_nav_tit h3:hover{color:#358ae5; }
+.list_nav_tit ul{ display:none;  background:#fff;color:#999; clear: both;  margin:0 !important;}
+
+.list_nav_tit ul li{width: 215px;padding-left: 35px;margin: 0 auto;height:45px;line-height:35px;font-size:16px;cursor: pointer;margin-bottom: 5px;border-bottom: 1px dashed #dedede;background: url(2017_w_img05.png) 10px center no-repeat;}
+.list_nav_tit ul li a{display: block;line-height: 45px;color: #666;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;} 
+.list_nav_tit ul li span{ width:5px; height:5px;  float: left;}
+.list_nav_tit ul li:hover{display:block;color:#358ae5;}
+.list_nav_tit ul li a:hover{ color:#358ae5; font-size:16px; } 
+.list_nav_tit ul li.on{ font-size:16px; background: url(2017_w_img04.png) 10px center no-repeat; }
+.list_nav_tit ul li.on a{ color:#358ae5; display:block; } 
+
+
+/*右侧*/
+.RightCon{width: 900px;/* padding:15px; */min-height: calc(100vh - 540px);}
+.RightCon.border{width: 870px;padding: 15px 15px 0;min-height: 805px;}
+.RightCon .Title{position:relative;width:100%;height:40px;border-bottom:1px solid #e2e2e2;margin-bottom: 15px;}
+.RightCon .Title>span{display:inline-block;height:37px;padding:0 15px;border-bottom:4px solid #358ae5;color:#358ae5;font-size: 18px;line-height:37px;cursor:default;}
+.RightCon .Title>a{ display:inline-block; height:37px; padding:0 15px; font-size:17px; line-height:37px; margin-right:10px;}
+.RightCon .Title>a.on,.RightCon .Title>a:hover{ border-bottom:4px solid #358ae5; color:#358ae5;}
+
+/*文章列表*/
+ul.NewsList{padding:0px 5px;min-height: 250px;}
+ul.NewsList li{line-height: 35px;background: url(2020_ind_ico.png) no-repeat 0px center;padding-left:15px;height: 35px;overflow: hidden;transition: all 0.3s ease-in 0s;-moz-transition: all 0.3s ease-in 0s;-webkit-transition: all 0.3s ease-in 0s;font-size: 14px;}
+ul.NewsList li:hover{margin-left:5px;transition: all 0.3s ease-in 0s;-moz-transition: all 0.3s ease-in 0s;-webkit-transition: all 0.3s ease-in 0s;}
+ul.NewsList li a{ float:left; display:inline-block; width:80%;  overflow:hidden; white-space:nowrap; text-overflow:ellipsis;font-size: 16px;}
+ul.NewsList li span{float:right;display:inline-block;text-align:right;width: 15%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size: 16px;color:#999;}
+.RightCon .Title>span{display:inline-block;height:37px;padding:0 15px;border-bottom:4px solid #358ae5;color:#358ae5;}
+ul.NewsList li.b{ height:0; border-bottom: 1px dotted #cccccc; padding-bottom: 10px; margin-bottom: 10px; background:none;}

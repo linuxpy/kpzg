@@ -1,0 +1,15 @@
+/**
+ * 公共部分样式
+ **/
+body, div, ul, li, a, p, img{margin: 0; padding: 0; font-size: 14px}
+
+body{background: #F4F4F4;font-family: "微软雅黑";}
+
+ul{list-style: none}
+li{float: left}
+
+a{color: #000; text-decoration: none}
+
+img{border: 0}
+
+.maxBox{background: url("../images/max_box_bg.jpg") no-repeat center top; height: auto}

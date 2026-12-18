@@ -1,0 +1,152 @@
+﻿/**
+ * 详情页面样式
+ **/
+
+.nav{
+    background: #FFF url("../images/nav_bg.png") no-repeat center top;
+    width: 1000px;
+    height: 71px;
+    margin-top: 10px;
+}
+
+.contentInfo{
+    width: 1000px;
+    margin: 0 auto;
+    height: auto;
+    background: #FFF;
+}
+
+.currentLocation{
+    width: 980px;
+    margin: 0 auto;
+    height: 49px;
+    padding: 0 10px;
+}
+
+.currentLocationInfo{
+    width: 940px;
+    margin: 0px auto 10px;
+    text-align: center;
+    border-bottom: 2px solid #DDD;
+    padding: 11px 9px 15px;
+}
+
+.nowCurrentLocation{
+    font-size: 17px;
+    font-weight: bolder;
+}
+
+.currentLocationInfo a:hover{
+    color: #B99450;
+}
+
+.contentData{
+    min-height: 800px;
+    width: 980px;
+    margin: 0 auto;
+    background: #FFF;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.conetneDataLeft, .conetneDataRight{
+    float: left;
+}
+
+.conetneDataLeft{
+    width: 661px;
+    height: auto;
+    margin-left: 10px;
+    margin-right: 9px;
+}
+
+.conetneDataRight{
+    width: 300px;
+    height: auto;
+    margin-bottom: -9999px;
+    padding-bottom: 9999px;
+}
+
+.contentTitle{
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+    background: #505050;
+    margin: 0px auto;
+    color: #FFF;
+}
+
+.contentTime{
+    height: 35px;
+    line-height: 35px;
+    border-bottom: 2px dotted #EDEDED;
+    color: #CBCAD0;
+}
+
+.contentTime1, .contentNumber{
+    display: inline-block;
+    float: left;
+}
+
+.contentNumber{
+    width: 495px;
+    text-align: right;
+}
+
+.listDataRight{
+    width: 276px;
+    padding: 12px;
+}
+
+.listDataRight li{
+    float: none;
+    height: 40px;
+    line-height: 40px;
+    border-bottom: 1px solid #DFDFDF;
+}
+
+.listDataRightItem, .listDataRightTitle, .listDataRightMore{
+    float: left;
+    display: inline-block;
+}
+
+.listDataRightItem{
+    background: url("../images/list_item.jpg") no-repeat center center;
+    width: 20px;
+    height: 40px;
+}
+
+.listDataRightTitle{
+    width: 216px;
+    height: 40px;
+    line-height: 40px;
+}
+
+.listDataRightMore{
+    background: url("../images/content_selected.jpg") no-repeat center center;
+    width: 40px;
+    height: 40px;
+}
+
+.conetneDataRight li a{
+    width: 276px;
+    height: 41px;
+    display: inline-block;
+}
+
+.conetneDataRight a:hover{
+    background: #BF9D5D;
+}
+
+.conetneDataRight a:hover .listDataRightMore{
+    background: url("../images/list_left_selected.jpg") no-repeat center center;
+}
+
+.contentPag p{
+    line-height: 35px;
+}
+
+.contentPag{
+    margin-top: 20px;
+    text-indent: 2em;
+}

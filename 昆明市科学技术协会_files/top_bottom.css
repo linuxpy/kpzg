@@ -1,0 +1,190 @@
+/**
+ * 头部和底部样式
+ **/
+
+/*-------------------- 头部样式 --------------------*/
+.top{
+    height: auto;
+}
+
+.topContent{
+    width: 1000px;
+    margin: 0 auto;
+    height: auto;
+}
+
+.logo{
+    background: url("../images/logo.png") no-repeat center;
+    width: 1000px;
+    margin: 0 auto;
+    height: 116px;
+}
+
+.function{
+    height: 25px;
+}
+
+.time, .search{
+    float: left;
+}
+
+.time span{
+    height: 25px;
+    line-height: 25px;
+    color: #A7A7A7;
+}
+
+.search{
+    background: url("../images/search.png") no-repeat;
+    height: 25px;
+    width: 300px;
+    margin-left: 360px;
+}
+
+.nav{
+    background: url("../images/nav_bg.png") no-repeat;
+    width: 1000px;
+    height: 71px;
+    margin-top: 10px;
+}
+
+.nav ul{
+    position: absolute;
+}
+
+.nav li, .nav ul li ul li{
+    width: 111px;
+}
+
+.nav ul li ul li{
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.nav ul li a{
+    display: inline-block;
+    width: 125px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    float: left;
+    color: #FFF;
+    font-size: 16px;
+}
+
+.searchText{
+    float: right;
+    margin-right: 15px;
+    height: 20px;
+    width: 247px;
+    border: 0;
+    margin-top: 1px;
+    outline: none;
+    background: rgba(0,0,0,0);
+    filter: progid:DXImageTransform.Microsoft.gradient(GradientType = 1, startColorstr=#11111100,  endColorstr=#11111100 );
+    line-height: 20px;
+}
+
+.nav ul li ul{
+    position: relative;
+    display: none;
+}
+
+.nav ul li ul li a{
+    display: inline-block;
+    width: 125px;
+    height: 30px;
+    color: #000;
+    font-size: 14px;
+    line-height: 30px;
+    font-weight: normal;
+}
+
+.twoNav_top{
+    background: url("../images/twoNav_topBg.png") no-repeat;
+    height: 20px !important;
+    margin-top: -10px;
+}
+
+.twoNav_one{
+    background: url("../images/twoNav_one.png") no-repeat;
+}
+
+.twoNav_two{
+    background: url("../images/twoNav_two.png") no-repeat;
+}
+
+.twoNav_three{
+    background: url("../images/twoNav_three.png") no-repeat;
+    height: 56px !important;
+}
+
+.searchBtn{
+    float: left;
+    border: 0;
+    background: url("../images/search_btn.png") no-repeat center center;
+    width: 20px;
+    height: 25px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/*-------------------- 底部样式 --------------------*/
+.bottom{background: #F4F4F4 url("../images/bottom_bg.jpg") no-repeat center top; height: 400px;}
+.bottomContent{width: 1000px; margin: 0px auto; padding-top: 125px;  }
+
+.address, .copyright, .filing{
+    text-align: center;
+    margin: 8px 0;
+    font-family: "微软雅黑";
+}
+.copyright{font-size: 18px;}
+.copyright a{font-size: 18px; text-decoration: solid;}
+.filing{
+    height: 30px;
+    margin: 0 auto;
+    width: 335px;
+}
+.filing span{display: inline-block; float: left; height: 30px; line-height: 30px;  }
+
+.kmgIco{background: url("../images/kmg_logo.jpg") no-repeat; width: 107px; margin-left: 10px;}
+
+/*-------------------- 右侧浮动样式 --------------------*/
+
+
+/*-------------------- 友情链接样式 --------------------*/
+.linksContent{width: 1000px; margin: 30px auto;}
+.linksTitle{height: 27px; line-height: 27px; width: 988px; margin: 0 auto;  }
+.linksTitle span{display: inline-block; float: left; margin: 0 5px; font-size: 16px; font-weight: bolder; color: #565555;  }
+.linksButtomSlind{border-bottom: 2px solid #8A8A8A;}
+.linkData{
+    height: 60px;
+    width: 1000px;
+    margin: 25px auto 30px;
+}
+.nationwide, .province, .city, .characteristic, .recommend{
+    float: left;
+    width: 180px;
+    height: 25px;
+    margin: 0 10px;
+}
+.dk_options_inner li{float: none;}
+
+.linkData select{
+    width: 180px;
+    height: 25px;
+    background: url("../images/selected_bg.png") no-repeat scroll 152px center #242423;
+    border: 0;
+    color: #FFF;
+    padding-left: 10px;
+    line-height: 25px;
+    appearance: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    overflow: hidden;
+}
+
+.linkData select option{
+    padding: 8px 0;
+}
